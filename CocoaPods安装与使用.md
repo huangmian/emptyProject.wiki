@@ -39,5 +39,5 @@ $ sudo gem install cocoapods
 等上十几秒钟，CocoaPods就可以在你本地下载并且安装好了，不再需要其他设置。
 
 ## 参考链接
-[http://code4app.com/article/cocoapods-install-usage](http://code4app.com/article/cocoapods-install-usage
+[http://code4app.com/article/cocoapods-install-usage](http://code4app.com/article/cocoapods-install-usage)
 [https://github.com/CocoaPods](https://github.com/CocoaPods)
